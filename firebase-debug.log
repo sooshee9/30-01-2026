@@ -1,0 +1,23 @@
+[debug] [2026-01-29T09:20:38.697Z] ----------------------------------------------------------------------
+[debug] [2026-01-29T09:20:38.700Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Admin\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2026-01-29T09:20:38.700Z] CLI Version:   15.4.0
+[debug] [2026-01-29T09:20:38.701Z] Platform:      win32
+[debug] [2026-01-29T09:20:38.701Z] Node Version:  v24.13.0
+[debug] [2026-01-29T09:20:38.701Z] Time:          Thu Jan 29 2026 14:50:38 GMT+0530 (India Standard Time)
+[debug] [2026-01-29T09:20:38.701Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  F:\ACU\Sooraj\Final Back Up\17-01-2026\16-01-2026 5 pm\15-08-2025\e
+
+Before we get started, keep in mind:
+
+  * You are initializing within an existing Firebase project directory
+
